@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="a quiet space for daily gratitude">
+    <meta name="theme-color" content="#faf9f7" id="theme-color">
+    <title>bless</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header reveal">
+            <div class="header-row">
+                <h1 class="title">bless</h1>
+                <button class="toggle" id="toggle" aria-label="toggle theme">✦</button>
+            </div>
+            <div class="header-meta">
+                <time class="date" id="date"></time>
+                <span class="dot">·</span>
+                <p class="greeting" id="greeting"></p>
+            </div>
+        </header>
+
+        <section class="alive reveal">
+            <p class="pulse">smile :&#x29; because...you are alive.</p>
+        </section>
+
+        <section class="journal reveal">
+            <input type="text" class="input" id="input" placeholder="what are you grateful for?" autocomplete="off"
+                spellcheck="false" maxlength="120">
+            <div class="line"></div>
+            <p class="count" id="count"></p>
+        </section>
+
+        <section class="entries" id="entries"></section>
+
+        <p class="reset-note reveal">blessings reset at midnight</p>
+
+        <!-- sparkle canvas for delight -->
+        <canvas class="sparkle-canvas" id="sparkle"></canvas>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
